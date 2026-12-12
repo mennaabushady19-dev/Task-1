@@ -1,0 +1,265 @@
+*{
+    box-sizing: border-box;
+}
+.clear-fix{
+    clear: both;
+}
+
+#herosection .container{
+    width: 90%;
+    margin: auto;
+    background-color: rgb(0, 63, 136);
+    border-radius: 10px;
+    padding:50px ;
+}
+#herosection {
+    background-color: rgb(232, 243, 255);
+    text-align: center;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    padding:20px ;
+    
+}
+
+#herosection .title h1{
+    color: rgb(255, 255, 255);
+}
+
+#herosection .title p{
+    color: rgb(237, 237, 237);
+    padding-bottom: 20px;
+}
+#herosection .links a{
+    background-color: rgba(0, 81, 128, 0.266);
+    color: rgb(247, 247, 247);
+    padding: 10px 20px;
+    border-radius: 50px;
+    border: 1px solid rgb(1, 79, 148);
+    text-decoration: none;
+}
+
+
+
+
+#Aboutme .container1{
+    width: 90%;
+    margin: auto;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding:10px 30px ;
+}
+#Aboutme{
+    background-color: rgb(232, 243, 255);
+    padding:20px ;
+}
+
+#Aboutme .container1 h2{
+    color: rgb(0, 63, 136);
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgb(150, 203, 255);
+}
+    
+
+#Aboutme .container1 img{
+    width: 110px;
+    border-radius: 9999px;
+    float: left;
+    margin-right: 16px;
+}
+
+#Aboutme .container1 p{
+    color: rgb(84, 84, 84);
+    padding-top: 20px;
+}
+
+#Aboutme .container1 button{
+    color: rgb(250, 250, 250);
+    background-color: rgb(0, 63, 136);
+    border-radius: 4px;
+    border: 1px solid white;
+    padding: 10px 20px;
+    
+}
+
+#myskills .container2{
+    width: 90%;
+    margin: auto;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding:10px 30px ;
+
+    }
+
+    #myskills{
+    background-color: rgb(232, 243, 255);
+    padding:20px ;
+
+}
+
+#myskills .container2 h2{
+    color: rgb(0, 63, 136);
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgb(150, 203, 255);
+}
+#myskills .container2 p{
+    color: rgb(84, 84, 84);
+}
+
+#myskills .container2 .cards .card1{
+    width: 25%;
+    float: left;
+    padding: 8px ;
+
+}
+.Inner{
+    border: 1px solid rgb(211, 233, 255);
+    background-color: rgb(239, 247, 255);
+    padding:0 8px;
+    border-radius: 4px;
+}
+
+
+#myskills .container2 .cards .card1 h3{
+    color: rgb(0, 80, 149);
+    
+}
+
+#experience .container3{
+    width: 90%;
+    margin: auto;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding:10px 30px ;
+ }
+
+ #experience {
+    background-color: rgb(232, 243, 255);
+    margin:left;
+    padding:20px ;
+    
+}
+.exp1{
+    background-color: rgb(247, 251, 255);
+    margin:left;
+    border-radius: 10px;
+    border-left:4px solid rgb(0, 79, 132);
+    border-top: 1px solid rgb(243, 243, 243);
+    border-right: 1px solid rgb(243, 243, 243);
+    border-bottom: 1px solid rgb(243, 243, 243);
+    padding:20px ;
+    margin-bottom: 16px;
+
+}
+
+
+#experience .container3 h2{
+    color: rgb(0, 63, 136);
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgb(150, 203, 255);
+}
+
+#experience .exp1 .desexperience img{
+    width: 100px;
+    padding-right: 12px;
+    
+} 
+#experience .exp1 .desexperience .company{
+    color: rgb(1, 70, 129);
+    display: block;
+    margin-bottom: 10px;
+
+}
+#experience .exp1 .desexperience .date{
+    color: rgb(115, 115, 115);
+}
+
+.desexperience .job-info h3{
+    color: rgb(39, 39, 39);
+
+
+}
+.desexperience img {
+
+    width: 80px;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid rgb(196, 224, 255);
+    margin-right: 15px;
+}
+
+.desexperience >div {
+
+    display: inline-block;
+}
+
+.job-info .TechCrop {
+
+    display: block;
+}
+.exp1 p{
+    color: rgb(91, 91, 91);
+}
+
+#contactme .containe4{
+    width: 90%;
+    margin: auto;
+    background-color: rgb(0, 63, 136);
+    border-radius: 10px;
+    padding:10px 30px 30px ;
+
+}
+
+#contactme {
+    background-color: rgb(232, 243, 255);
+    margin: left;
+    padding:20px ;
+
+    
+}
+#contactme .title h2{
+    color: rgb(255, 255, 255);
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgb(150, 203, 255);
+
+}
+
+#contactme .title p{
+    color: rgb(241, 241, 241);
+    margin-bottom: 30px;
+}
+
+#contactme .links a{
+    background-color: rgba(0, 81, 128, 0.143);
+    color: rgb(247, 247, 247);
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 1px solid rgba(2, 95, 188, 0.821);
+    text-decoration: none;
+}
+
+#footer .container5{
+    width: 90%;
+    margin: auto;
+    background-color: rgb(0, 18, 38);
+    border-radius: 10px;
+    padding:50px ;
+}
+
+#footer{
+    background-color: rgb(232, 243, 255);
+    text-align: center;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+
+    padding:20px ;
+
+}
+#footer p{
+    color: rgb(253, 253, 253);
+    
+}
+#footer p span{
+    color: rgb(75, 135, 255);
+    
+}
